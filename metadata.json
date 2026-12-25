@@ -1,0 +1,6 @@
+{
+  "name": "Quadros Gigantes Personalizados",
+  "description": "Quadros gigantes personalizados e galeria de artes prontas com impressão fotográfica HD e acabamento exclusivo Borda Infinita (com moldura interna oculta).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
